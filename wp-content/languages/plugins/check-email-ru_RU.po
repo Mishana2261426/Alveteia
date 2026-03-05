@@ -1,0 +1,427 @@
+# Translation of Plugins - Check &amp; Log Email &#8211; Easy Email Testing &amp; Mail logging - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Check &amp; Log Email &#8211; Easy Email Testing &amp; Mail logging - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2024-02-24 21:20:15+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Check &amp; Log Email &#8211; Easy Email Testing &amp; Mail logging - Stable (latest release)\n"
+
+#: include/Core/Check_Email_Multisite.php:98
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:265
+msgid "General"
+msgstr "Общие"
+
+#: include/Check_Email_SMTP_Tab.php:211
+#: include/Core/Check_Email_Multisite.php:99
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:267
+msgid "SMTP"
+msgstr "SMTP"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:273
+msgid "Suggest a feature"
+msgstr "Предложить функционал"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:266
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:283
+msgid "Logging"
+msgstr "Журналирование"
+
+#: include/Core/Check_Email_Multisite.php:129
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:31
+msgid "Override Emails From"
+msgstr "Отмена писем от"
+
+#: include/Core/Check_Email_Multisite.php:135
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:746
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:429
+msgid "Check this box if you would like override wordpress default from email and name."
+msgstr "Установите этот флажок, если вы хотите переопределить стандартные параметры wordpress - email и имя."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:32
+msgid "Change the \"from\" name."
+msgstr "Измените имя \"от\"."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:33
+msgid "Change the \"from\" email."
+msgstr "Измените электронную почту \"от\"."
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:41
+msgid "Host:"
+msgstr "Хост:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:44
+msgid "Port:"
+msgstr "Порт:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:47
+msgid "CharSet:"
+msgstr "Набор символов:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:67
+msgid "MIME-Version: %s"
+msgstr "MIME-версия: %s"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:68
+msgid "From: %s"
+msgstr "От: %s"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:95
+msgid "\\n"
+msgstr "\\n"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:96
+msgid "\\r\\n"
+msgstr "\\r\\n"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:35
+msgid "Mailer:"
+msgstr "Mailer:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:38
+msgid "SendMail path:"
+msgstr "Путь к SendMail:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:50
+msgid "Content-Type:"
+msgstr "Тип содержимого:"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:69
+msgid "Content-Type: %s"
+msgstr "Тип содержимого: %s"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:124
+msgid "Headers"
+msgstr "Заголовки"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:575
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:258
+msgid "Note"
+msgstr "Примечание"
+
+#: include/Util/helper.php:136
+msgid "ID"
+msgstr "ID"
+
+#: include/Core/UI/list_table/Check_Email_Error_Tracker.php:97
+#: include/Core/UI/list_table/Check_Email_Error_Tracker.php:165
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:115
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:194
+msgid "Delete"
+msgstr "Удалить"
+
+#: include/Check_Email_Encode_Tab.php:121
+#: include/Check_Email_Notify_Tab.php:381 include/Check_Email_SMTP_Tab.php:399
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:298
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:590
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:273
+msgid "Save"
+msgstr "Сохранить"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:215
+#: include/Core/Request/Check_Email_Log_List_Action.php:280
+#: include/Core/Request/Check_Email_Log_List_Action.php:507
+msgid "Close"
+msgstr "Закрыть"
+
+#: check-email.php:207
+#: include/Core/UI/Component/Check_Email_Dashboard_Widget.php:39
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:190
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:191
+msgid "Settings"
+msgstr "Настройки"
+
+#: include/Core/Check_Email_Export_Log.php:354
+#: include/Core/Check_Email_Export_Log.php:366
+#: include/Core/UI/Component/Check_Email_Dashboard_Widget.php:37
+#: include/Core/UI/Page/Check_Email_Analyzer.php:376
+msgid "Status"
+msgstr "Статус"
+
+#: include/Core/Check_Email_Multisite.php:65
+#: include/Core/Check_Email_Multisite.php:66
+#: include/Core/UI/Page/Check_Email_Dashboard.php:51
+#: include/Core/UI/Page/Check_Email_Error_Tracker_list.php:70
+#: include/Core/UI/Page/Check_Email_Error_Tracker_list.php:94
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:55
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:255
+#: include/Core/UI/Page/Check_Email_Status_Page.php:37
+#: include/Core/UI/Page/Check_Email_Status_Page.php:38
+#: include/Core/UI/Page/Check_Email_Status_Page.php:61
+#: include/Core/UI/Page/Check_Email_Wizard_Page.php:60
+msgid "Check & Log Email"
+msgstr "Check & Log Email"
+
+#. Description of the plugin
+#: check-email.php
+msgid "Check & Log email allows you to test if your WordPress installation is sending emails correctly and logs every email."
+msgstr "Check & Log email позволяет проверить, правильно ли ваша установка WordPress отправляет электронные письма, и регистрирует каждое письмо."
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:74
+#: include/Util/helper.php:142
+msgid "Sent at"
+msgstr "Отправлено"
+
+#: include/Core/Check_Email_Export_Log.php:326
+#: include/Core/Request/Check_Email_Log_List_Action.php:78
+#: include/Core/Request/Check_Email_Log_List_Action.php:443
+#: include/Util/helper.php:137
+msgid "To"
+msgstr "Кому"
+
+#: include/Core/Check_Email_Export_Log.php:333
+#: include/Core/Request/Check_Email_Log_List_Action.php:82
+#: include/Core/Request/Check_Email_Log_List_Action.php:450
+#: include/Core/UI/Page/Check_Email_Analyzer.php:161
+#: include/Util/helper.php:139
+msgid "Subject"
+msgstr "Тема"
+
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:81
+msgid "Email Content"
+msgstr "Содержимое письма"
+
+#: include/Core/UI/list_table/Check_Email_Error_Tracker.php:78
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:82
+msgid "View Content"
+msgstr "Посмотреть содержимое"
+
+#: include/Core/UI/list_table/Check_Email_Error_Tracker.php:166
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:195
+msgid "Delete All Logs"
+msgstr "Удалить все журналы"
+
+#: include/Core/Check_Email_Export_Log.php:340
+#: include/Core/Request/Check_Email_Log_List_Action.php:456
+#: include/Util/helper.php:140
+msgid "Message"
+msgstr "Сообщение"
+
+#: include/Util/helper.php:141
+msgid "Attachment"
+msgstr "Вложение"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:474
+#: include/Util/helper.php:145
+msgid "BCC"
+msgstr "Скрытая копия"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:93
+#: include/Core/Request/Check_Email_Log_List_Action.php:478
+#: include/Util/helper.php:146
+msgid "Reply To"
+msgstr "Ответить на"
+
+#: include/Util/helper.php:148
+msgid "Sent Status"
+msgstr "Статус отправки"
+
+#: include/Core/UI/list_table/Check_Email_Error_Tracker.php:222
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:252
+msgid "Search by date"
+msgstr "Поиск по дате"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:29
+#: include/Core/UI/Page/Check_Email_Wizard_Page.php:113
+msgid "Allowed User Roles"
+msgstr "Разрешенные роли пользователей"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:34
+#: include/Core/UI/Page/Check_Email_Wizard_Page.php:187
+msgid "Enable Dashboard Widget"
+msgstr "Включить виджет консоли"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:30
+msgid "Remove Data on Uninstall?"
+msgstr "Удалить данные при деинсталляции?"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:427
+#: include/Core/UI/Page/Check_Email_Wizard_Page.php:146
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:110
+msgid "Administrator"
+msgstr "Администратор"
+
+#: include/Core/UI/Component/Check_Email_Dashboard_Widget.php:38
+#: include/Core/UI/Page/Check_Email_Dashboard.php:76
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:29
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:30
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:60
+msgid "Email Logs"
+msgstr "Журналы почты"
+
+#: include/Core/UI/Page/Check_Email_Error_Tracker_list.php:80
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:65
+msgid "Search Logs"
+msgstr "Журналы поиска"
+
+#: include/Core/UI/Page/Check_Email_Error_Tracker_list.php:110
+#: include/Core/UI/Page/Check_Email_Log_List_Page.php:83
+msgid "Entries per page"
+msgstr "Записей на страницу"
+
+#: include/Core/UI/list_table/Check_Email_Log_List_Table.php:224
+msgid "Your email log is empty"
+msgstr "Журнал электронной почты пуст"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:145
+msgid "Preview Content as HTML"
+msgstr "Предварительный просмотр содержимого как HTML"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:379
+msgid "There was some problem in deleting the email logs"
+msgstr "Возникла проблема с удалением журналов электронной почты"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:35
+msgid "Database Size Notification"
+msgstr "Уведомление о размере базы данных"
+
+#: check-email.php:59
+msgid "Check & Log Email requires at least PHP 5.6 to function properly. Please upgrade PHP."
+msgstr "Для правильной работы Check & Log Email требуется PHP не ниже 5.6. Пожалуйста, обновите PHP."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:444
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:127
+msgid "Administrator always has access and cannot be disabled."
+msgstr "Администратор всегда имеет доступ и не может быть отключен."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:473
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:156
+msgid "Check this box if you would like to completely remove all of its data when the plugin is deleted."
+msgstr "Установите этот флажок, если вы хотите полностью удалить все его данные при удалении плагина."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:518
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:201
+msgid "Check this box if you would like to enable dashboard widget."
+msgstr "Установите этот флажок, если вы хотите включить виджет консоли."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:562
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:245
+msgid "Notify %1$s if there are more than %2$s logs."
+msgstr "Уведомляйте %1$s, если журналов больше %2$s."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:574
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:257
+msgid "%1$s There are %2$s email logs currently logged in the database."
+msgstr "%1$s В настоящее время в базе данных зарегистрировано %2$s журналов электронной почты."
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:588
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:271
+msgid "Last notification email was sent on %1$s. Click %2$s button to reset sending the notification."
+msgstr "Последнее письмо с уведомлением было отправлено на %1$s. Нажмите кнопку %2$s, чтобы возобновить отправку уведомления."
+
+#: include/Core/UI/Component/Check_Email_Dashboard_Widget.php:29
+msgid "Total number of emails logged"
+msgstr "Общее количество зарегистрированных электронных писем"
+
+#: include/Core/UI/Component/Check_Email_Dashboard_Widget.php:15
+msgid "Check Email Summary"
+msgstr "Проверка сводки по электронной почте"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:279
+msgid "Core Check Email Log Settings"
+msgstr "Настройки журнала проверки электронной почты ядра"
+
+#: include/Core/UI/Page/Check_Email_Settings_Page.php:705
+#: include/Core/UI/Setting/Check_Email_Core_Setting.php:388
+msgid "Check & Log Email: Your log threshold of %s has been met"
+msgstr "Проверьте и запишите электронную почту: Ваш порог журнала %s достигнут"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:143
+msgid "Raw Email Content"
+msgstr "Необработанный контент электронной почты"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:103
+msgid "Send"
+msgstr "Отправить"
+
+#: include/Check_Email_SMTP_Tab.php:307
+#: include/Core/Check_Email_Export_Log.php:319
+#: include/Core/Check_Email_Multisite.php:247
+#: include/Core/Request/Check_Email_Log_List_Action.php:86
+#: include/Core/Request/Check_Email_Log_List_Action.php:465
+#: include/Core/UI/Page/Check_Email_Analyzer.php:159
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:86
+#: include/Util/helper.php:138 include/Util/helper.php:143
+msgid "From"
+msgstr "От"
+
+#: include/Core/Request/Check_Email_Log_List_Action.php:470
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:90
+#: include/Util/helper.php:144
+msgid "CC"
+msgstr "Копия"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:82
+msgid "Content type"
+msgstr "Тип содержимого"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:32
+msgid "Current mail settings"
+msgstr "Текущие настройки e-mail"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:94
+msgid "Header line break type"
+msgstr "Тип заглавной разделяющей линии"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:78
+msgid "MIME Version"
+msgstr "Версия MIME"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:56
+msgid "Send a test email"
+msgstr "Отправить тестовый e-mail"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:104
+msgid "Send test email"
+msgstr "Отправить тестовый e-mail"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:76
+msgid "Set your custom headers below"
+msgstr "Установите пользовательские заголовки ниже"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:72
+msgid "Use custom headers"
+msgstr "Использовать пользовательские заголовки"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:62
+msgid "Use standard headers"
+msgstr "Использовать стандартные заголовки"
+
+#: include/Core/Check_Email_Review.php:68
+msgid "Remind me later"
+msgstr "Напомнить позже"
+
+#: include/Core/UI/Page/Check_Email_Dashboard.php:130
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:115
+msgid "Click here"
+msgstr "Нажмите здесь"
+
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:24
+msgid "Security check failed"
+msgstr "Сбой проверки безопасности"
+
+#: include/Core/Check_Email_Review.php:67
+msgid "Rate the plugin"
+msgstr "Оцените плагин"
+
+#: include/Core/Check_Email_Review.php:69
+msgid "Don't show again"
+msgstr "Больше не показывать"
+
+#: include/Core/UI/Page/Check_Email_Dashboard.php:125
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:111
+msgid "Suggest a new feature!"
+msgstr "Предложите новую функцию!"
+
+#: include/Core/UI/Page/Check_Email_Dashboard.php:129
+#: include/Core/UI/Page/partials/check-email-admin-status-display.php:114
+msgid "Help us build the next set of features for Check & Log Email. Tell us what you think and we will make it happen!"
+msgstr "Помогите нам создать следующий набор функций для Check & Log Email. Расскажите нам, что вы думаете, и мы воплотим это в жизнь!"
+
+#: include/Core/Check_Email_Review.php:66
+msgid "Hi there! Stoked to see you're using Check & Log Email for a few days now - hope you like it! And if you do, please consider rating it. It would mean the world to us.  Keep on rocking!"
+msgstr "Привет! Рад видеть, что вы используете Check & Log Email уже несколько дней - надеюсь, вам это нравится! А если понравится, пожалуйста, оцените его. Для нас это будет очень важно.  Продолжайте в том же духе!"

@@ -1,0 +1,8 @@
+# WordPress uploads
+public/wp-content/uploads/
+
+# Images inside theme
+public/wp-content/themes/mytheme/assets/img/
+
+wp-content/ai1wm-backups/
+public/wp-content/ai1wm-backups/

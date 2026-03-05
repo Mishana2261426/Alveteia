@@ -1,0 +1,408 @@
+[2026-02-10 10:26:33] [upgrader::run_update_migrations] Running migrations.
+[2026-02-10 10:26:33] [upgrader::update_cache_rule] Start cache rule upgrade.
+[2026-02-10 10:26:33] [cloudflare::update_cache_rule_if_diff] Cloudflare API is not enabled or cache rule is not set. Enabled:  Rule set: 
+[2026-02-10 10:26:33] [upgrader::update_cache_rule] Cache rule updated.
+[2026-02-17 16:22:32] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 16:22:32] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 16:22:32] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 16:22:38] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 16:22:38] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 16:22:39] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 16:22:39] [cache_controller::start_cache_preloader_for_specific_urls] Adding 21 URLs to preloader queue
+[2026-02-17 16:22:39] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 16:23:04] [preloader::preloader_jobs] Preloading URL http://alter.local/search/
+[2026-02-17 16:23:04] [preloader::preloader_jobs] URL http://alter.local/search/ preloaded successfully.
+[2026-02-17 16:23:06] [preloader::preloader_jobs] Preloading URL http://alter.local/location/kak-nas-najti/
+[2026-02-17 16:23:06] [preloader::preloader_jobs] URL http://alter.local/location/kak-nas-najti/ preloaded successfully.
+[2026-02-17 16:23:08] [preloader::preloader_jobs] Preloading URL http://alter.local/doctor/kuzneczova-alesya-yurevna/
+[2026-02-17 16:23:08] [preloader::preloader_jobs] URL http://alter.local/doctor/kuzneczova-alesya-yurevna/ preloaded successfully.
+[2026-02-17 16:23:10] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/
+[2026-02-17 16:23:10] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/ preloaded successfully.
+[2026-02-17 16:23:12] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/
+[2026-02-17 16:23:12] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/ preloaded successfully.
+[2026-02-17 16:23:14] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/
+[2026-02-17 16:23:14] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/ preloaded successfully.
+[2026-02-17 16:23:16] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/
+[2026-02-17 16:23:16] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/ preloaded successfully.
+[2026-02-17 16:23:18] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/
+[2026-02-17 16:23:18] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/ preloaded successfully.
+[2026-02-17 16:23:20] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/
+[2026-02-17 16:23:20] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/ preloaded successfully.
+[2026-02-17 16:23:22] [preloader::preloader_jobs] Preloading URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/
+[2026-02-17 16:23:22] [preloader::preloader_jobs] URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/ preloaded successfully.
+[2026-02-17 16:23:24] [preloader::preloader_jobs] Preloading URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/
+[2026-02-17 16:23:24] [preloader::preloader_jobs] URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/ preloaded successfully.
+[2026-02-17 16:23:26] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/
+[2026-02-17 16:23:27] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/ preloaded successfully.
+[2026-02-17 16:24:05] [preloader::preloader_jobs] Preloading URL http://alter.local/vetapteka/
+[2026-02-17 16:24:10] [preloader::preloader_jobs] URL http://alter.local/vetapteka/ preloaded successfully.
+[2026-02-17 16:24:13] [preloader::preloader_jobs] Preloading URL http://alter.local/contacts/
+[2026-02-17 16:24:13] [preloader::preloader_jobs] URL http://alter.local/contacts/ preloaded successfully.
+[2026-02-17 16:24:15] [preloader::preloader_jobs] Preloading URL http://alter.local/vacancy/
+[2026-02-17 16:24:15] [preloader::preloader_jobs] URL http://alter.local/vacancy/ preloaded successfully.
+[2026-02-17 16:24:17] [preloader::preloader_jobs] Preloading URL http://alter.local/about/
+[2026-02-17 16:24:17] [preloader::preloader_jobs] URL http://alter.local/about/ preloaded successfully.
+[2026-02-17 16:24:19] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/
+[2026-02-17 16:24:19] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/ preloaded successfully.
+[2026-02-17 16:24:21] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/
+[2026-02-17 16:24:21] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/ preloaded successfully.
+[2026-02-17 16:24:23] [preloader::preloader_jobs] Preloading URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/
+[2026-02-17 16:24:23] [preloader::preloader_jobs] URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/ preloaded successfully.
+[2026-02-17 16:24:25] [preloader::preloader_jobs] Preloading URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/
+[2026-02-17 16:24:25] [preloader::preloader_jobs] URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/ preloaded successfully.
+[2026-02-17 16:26:04] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-17 16:26:06] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-17 16:26:08] [preloader::preloader_completed] Preloading complete
+[2026-02-17 17:58:06] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 17:58:06] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:58:06] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:58:08] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 17:58:08] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 17:58:08] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 17:58:08] [cache_controller::start_cache_preloader_for_specific_urls] Adding 21 URLs to preloader queue
+[2026-02-17 17:58:08] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 17:58:35] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 17:58:35] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:58:35] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:58:36] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 17:58:36] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 17:58:36] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 17:58:36] [cache_controller::start_cache_preloader_for_specific_urls] Unable to start the preloader. Another preloading process is currently running.
+[2026-02-17 17:58:36] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 17:59:07] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 17:59:07] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:59:07] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 17:59:07] [preloader::preloader_jobs] Preloading URL http://alter.local/search/
+[2026-02-17 17:59:09] [preloader::preloader_jobs] URL http://alter.local/search/ preloaded successfully.
+[2026-02-17 17:59:09] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 17:59:09] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 17:59:11] [preloader::preloader_jobs] Preloading URL http://alter.local/location/kak-nas-najti/
+[2026-02-17 17:59:19] [cloudflare::start_preloader_for_all_urls] Error wp_remote_post: Ошибка подключения при получении карты сайта http://alter.local/wp-sitemap.xml: cURL error 28: Operation timed out after 10003 milliseconds with 0 bytes received
+[2026-02-17 17:59:19] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 17:59:19] [cache_controller::start_cache_preloader_for_specific_urls] Unable to start the preloader. Another preloading process is currently running.
+[2026-02-17 17:59:19] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 17:59:20] [preloader::preloader_jobs] URL http://alter.local/location/kak-nas-najti/ preloaded successfully.
+[2026-02-17 17:59:27] [preloader::preloader_jobs] Preloading URL http://alter.local/doctor/kuzneczova-alesya-yurevna/
+[2026-02-17 17:59:28] [preloader::preloader_jobs] URL http://alter.local/doctor/kuzneczova-alesya-yurevna/ preloaded successfully.
+[2026-02-17 17:59:30] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/
+[2026-02-17 17:59:30] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/ preloaded successfully.
+[2026-02-17 17:59:32] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/
+[2026-02-17 17:59:32] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/ preloaded successfully.
+[2026-02-17 17:59:34] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/
+[2026-02-17 17:59:34] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/ preloaded successfully.
+[2026-02-17 17:59:36] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/
+[2026-02-17 17:59:36] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/ preloaded successfully.
+[2026-02-17 17:59:38] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/
+[2026-02-17 17:59:38] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/ preloaded successfully.
+[2026-02-17 17:59:40] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/
+[2026-02-17 17:59:40] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/ preloaded successfully.
+[2026-02-17 17:59:42] [preloader::preloader_jobs] Preloading URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/
+[2026-02-17 17:59:42] [preloader::preloader_jobs] URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/ preloaded successfully.
+[2026-02-17 17:59:44] [preloader::preloader_jobs] Preloading URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/
+[2026-02-17 17:59:44] [preloader::preloader_jobs] URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/ preloaded successfully.
+[2026-02-17 17:59:46] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/
+[2026-02-17 17:59:47] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/ preloaded successfully.
+[2026-02-17 17:59:49] [preloader::preloader_jobs] Preloading URL http://alter.local/vetapteka/
+[2026-02-17 17:59:50] [preloader::preloader_jobs] URL http://alter.local/vetapteka/ preloaded successfully.
+[2026-02-17 17:59:57] [preloader::preloader_jobs] Preloading URL http://alter.local/contacts/
+[2026-02-17 17:59:58] [preloader::preloader_jobs] URL http://alter.local/contacts/ preloaded successfully.
+[2026-02-17 18:00:00] [preloader::preloader_jobs] Preloading URL http://alter.local/vacancy/
+[2026-02-17 18:00:00] [preloader::preloader_jobs] URL http://alter.local/vacancy/ preloaded successfully.
+[2026-02-17 18:00:02] [preloader::preloader_jobs] Preloading URL http://alter.local/about/
+[2026-02-17 18:00:02] [preloader::preloader_jobs] URL http://alter.local/about/ preloaded successfully.
+[2026-02-17 18:00:04] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/
+[2026-02-17 18:00:04] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/ preloaded successfully.
+[2026-02-17 18:00:06] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/
+[2026-02-17 18:00:06] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/ preloaded successfully.
+[2026-02-17 18:00:08] [preloader::preloader_jobs] Preloading URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/
+[2026-02-17 18:00:08] [preloader::preloader_jobs] URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/ preloaded successfully.
+[2026-02-17 18:00:10] [preloader::preloader_jobs] Preloading URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/
+[2026-02-17 18:00:10] [preloader::preloader_jobs] URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/ preloaded successfully.
+[2026-02-17 18:00:12] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-17 18:00:12] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-17 18:00:14] [preloader::preloader_completed] Preloading complete
+[2026-02-17 18:02:41] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 18:02:41] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 18:02:41] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 18:02:43] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 18:02:43] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 18:02:43] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 18:02:43] [cache_controller::start_cache_preloader_for_specific_urls] Adding 21 URLs to preloader queue
+[2026-02-17 18:02:43] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 18:03:43] [preloader::preloader_jobs] Preloading URL http://alter.local/search/
+[2026-02-17 18:03:43] [preloader::preloader_jobs] URL http://alter.local/search/ preloaded successfully.
+[2026-02-17 18:03:45] [preloader::preloader_jobs] Preloading URL http://alter.local/location/kak-nas-najti/
+[2026-02-17 18:03:45] [preloader::preloader_jobs] URL http://alter.local/location/kak-nas-najti/ preloaded successfully.
+[2026-02-17 18:03:47] [preloader::preloader_jobs] Preloading URL http://alter.local/doctor/kuzneczova-alesya-yurevna/
+[2026-02-17 18:03:48] [preloader::preloader_jobs] URL http://alter.local/doctor/kuzneczova-alesya-yurevna/ preloaded successfully.
+[2026-02-17 18:03:50] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/
+[2026-02-17 18:03:50] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/ preloaded successfully.
+[2026-02-17 18:03:52] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/
+[2026-02-17 18:03:52] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/ preloaded successfully.
+[2026-02-17 18:03:54] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/
+[2026-02-17 18:03:54] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/ preloaded successfully.
+[2026-02-17 18:03:56] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/
+[2026-02-17 18:03:57] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/ preloaded successfully.
+[2026-02-17 18:03:59] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/
+[2026-02-17 18:03:59] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/ preloaded successfully.
+[2026-02-17 18:04:01] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/
+[2026-02-17 18:04:01] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/ preloaded successfully.
+[2026-02-17 18:04:03] [preloader::preloader_jobs] Preloading URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/
+[2026-02-17 18:04:03] [preloader::preloader_jobs] URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/ preloaded successfully.
+[2026-02-17 18:04:05] [preloader::preloader_jobs] Preloading URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/
+[2026-02-17 18:04:05] [preloader::preloader_jobs] URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/ preloaded successfully.
+[2026-02-17 18:04:12] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/
+[2026-02-17 18:04:13] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/ preloaded successfully.
+[2026-02-17 18:04:15] [preloader::preloader_jobs] Preloading URL http://alter.local/vetapteka/
+[2026-02-17 18:04:15] [preloader::preloader_jobs] URL http://alter.local/vetapteka/ preloaded successfully.
+[2026-02-17 18:04:17] [preloader::preloader_jobs] Preloading URL http://alter.local/contacts/
+[2026-02-17 18:04:17] [preloader::preloader_jobs] URL http://alter.local/contacts/ preloaded successfully.
+[2026-02-17 18:04:19] [preloader::preloader_jobs] Preloading URL http://alter.local/vacancy/
+[2026-02-17 18:04:19] [preloader::preloader_jobs] URL http://alter.local/vacancy/ preloaded successfully.
+[2026-02-17 18:04:21] [preloader::preloader_jobs] Preloading URL http://alter.local/about/
+[2026-02-17 18:04:21] [preloader::preloader_jobs] URL http://alter.local/about/ preloaded successfully.
+[2026-02-17 18:04:23] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/
+[2026-02-17 18:04:23] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/ preloaded successfully.
+[2026-02-17 18:04:25] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/
+[2026-02-17 18:04:25] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/ preloaded successfully.
+[2026-02-17 18:04:27] [preloader::preloader_jobs] Preloading URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/
+[2026-02-17 18:04:27] [preloader::preloader_jobs] URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/ preloaded successfully.
+[2026-02-17 18:04:29] [preloader::preloader_jobs] Preloading URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/
+[2026-02-17 18:04:30] [preloader::preloader_jobs] URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/ preloaded successfully.
+[2026-02-17 18:04:32] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-17 18:04:32] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-17 18:04:34] [preloader::preloader_completed] Preloading complete
+[2026-02-17 19:25:32] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-17 19:25:32] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 19:25:32] [cache_controller::purge_cache_when_post_is_published] Purge cache for only post id 433 and related contents - Fired action: transition_post_status
+[2026-02-17 19:25:32] [cache_controller::purge_cache_on_theme_edit] Purge whole cache - Fired action: wp_update_nav_menu
+[2026-02-17 19:25:34] [cache_controller::purge_all] Purged whole cache
+[2026-02-17 19:25:34] [cloudflare::start_preloader_for_all_urls] Preload sitemap http://alter.local/wp-sitemap.xml
+[2026-02-17 19:25:34] [cloudflare::start_preloader_for_all_urls] Getting last published posts for post types: Array
+(
+    [0] => post
+    [1] => page
+    [2] => service
+    [3] => why
+    [4] => site_settings
+    [5] => main_store
+    [6] => location
+    [7] => doctor
+    [8] => team
+    [9] => promo
+    [10] => product
+    [11] => review
+)
+
+[2026-02-17 19:25:34] [cache_controller::start_cache_preloader_for_specific_urls] Adding 21 URLs to preloader queue
+[2026-02-17 19:25:34] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-17 19:26:28] [preloader::preloader_jobs] Preloading URL http://alter.local/search/
+[2026-02-17 19:26:28] [preloader::preloader_jobs] URL http://alter.local/search/ preloaded successfully.
+[2026-02-17 19:26:30] [preloader::preloader_jobs] Preloading URL http://alter.local/location/kak-nas-najti/
+[2026-02-17 19:26:30] [preloader::preloader_jobs] URL http://alter.local/location/kak-nas-najti/ preloaded successfully.
+[2026-02-17 19:26:32] [preloader::preloader_jobs] Preloading URL http://alter.local/doctor/kuzneczova-alesya-yurevna/
+[2026-02-17 19:26:32] [preloader::preloader_jobs] URL http://alter.local/doctor/kuzneczova-alesya-yurevna/ preloaded successfully.
+[2026-02-17 19:26:34] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/
+[2026-02-17 19:26:34] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-5/ preloaded successfully.
+[2026-02-17 19:26:36] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/
+[2026-02-17 19:26:36] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-4/ preloaded successfully.
+[2026-02-17 19:26:38] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/
+[2026-02-17 19:26:38] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-3/ preloaded successfully.
+[2026-02-17 19:26:40] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/
+[2026-02-17 19:26:40] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b-2/ preloaded successfully.
+[2026-02-17 19:26:42] [preloader::preloader_jobs] Preloading URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/
+[2026-02-17 19:26:43] [preloader::preloader_jobs] URL http://alter.local/review/ochen-blagodarny-klinike-alveteya-za-zabotu-i-professionalizm-vrachi-vnimatelno-otnosyatsya-k-zhivotnym-vsyo-podrobno-obyasnyayut-i-ne-naznachayut-lishnego-blagodarya-im-nash-pitomecz-b/ preloaded successfully.
+[2026-02-17 19:26:45] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/
+[2026-02-17 19:26:45] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek-2/ preloaded successfully.
+[2026-02-17 19:26:47] [preloader::preloader_jobs] Preloading URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/
+[2026-02-17 19:26:47] [preloader::preloader_jobs] URL http://alter.local/product/novye-racziony-grandorf-v-assortimente/ preloaded successfully.
+[2026-02-17 19:26:49] [preloader::preloader_jobs] Preloading URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/
+[2026-02-17 19:26:49] [preloader::preloader_jobs] URL http://alter.local/product/inspector-zashhita-ot-bloh-i-kleshhej/ preloaded successfully.
+[2026-02-17 19:26:51] [preloader::preloader_jobs] Preloading URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/
+[2026-02-17 19:26:51] [preloader::preloader_jobs] URL http://alter.local/product/akcziya-na-preparat-dlya-podderzhki-pochek/ preloaded successfully.
+[2026-02-17 19:27:20] [preloader::preloader_jobs] Preloading URL http://alter.local/vetapteka/
+[2026-02-17 19:27:20] [preloader::preloader_jobs] URL http://alter.local/vetapteka/ preloaded successfully.
+[2026-02-17 19:27:22] [preloader::preloader_jobs] Preloading URL http://alter.local/contacts/
+[2026-02-17 19:27:22] [preloader::preloader_jobs] URL http://alter.local/contacts/ preloaded successfully.
+[2026-02-17 19:27:24] [preloader::preloader_jobs] Preloading URL http://alter.local/vacancy/
+[2026-02-17 19:27:24] [preloader::preloader_jobs] URL http://alter.local/vacancy/ preloaded successfully.
+[2026-02-17 19:27:26] [preloader::preloader_jobs] Preloading URL http://alter.local/about/
+[2026-02-17 19:27:26] [preloader::preloader_jobs] URL http://alter.local/about/ preloaded successfully.
+[2026-02-17 19:27:28] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/
+[2026-02-17 19:27:28] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-koshki-slezyatsya-glaza-i-kogda-pora-idti-k-vrachu-2/ preloaded successfully.
+[2026-02-17 19:27:30] [preloader::preloader_jobs] Preloading URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/
+[2026-02-17 19:27:30] [preloader::preloader_jobs] URL http://alter.local/pochemu-u-sobaki-vypadaet-sherst-i-kak-ponyat-prichinu/ preloaded successfully.
+[2026-02-17 19:27:32] [preloader::preloader_jobs] Preloading URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/
+[2026-02-17 19:27:33] [preloader::preloader_jobs] URL http://alter.local/kak-podgotovit-pitomcza-k-vakczinaczii-bez-stressa/ preloaded successfully.
+[2026-02-17 19:27:35] [preloader::preloader_jobs] Preloading URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/
+[2026-02-17 19:27:35] [preloader::preloader_jobs] URL http://alter.local/allergiya-u-koshek-kak-raspoznat-i-lechit/ preloaded successfully.
+[2026-02-17 19:27:37] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-17 19:27:37] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-17 19:27:39] [preloader::preloader_completed] Preloading complete
+[2026-02-18 08:04:11] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-18 08:04:11] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 199 and related contents - Fired action: clean_post_cache
+[2026-02-18 08:04:11] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 434 and related contents - Fired action: clean_post_cache
+[2026-02-18 08:04:11] [cache_controller::start_cache_preloader_for_specific_urls] Adding 5 URLs to preloader queue
+[2026-02-18 08:04:11] [cache_controller::purge_urls] Purged cache for http://alter.local/?post_type=acf-field-group&p=199, http://alter.local/author/admin/, http://alter.local/author/admin/feed/ + 2 others
+[2026-02-18 08:04:11] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-18 08:04:26] [preloader::preloader_jobs] Preloading URL http://alter.local/?post_type=acf-field-group&p=199
+[2026-02-18 08:04:27] [preloader::preloader_jobs] Error preloading URL http://alter.local/?post_type=acf-field-group&p=199. Status: 404
+[2026-02-18 08:04:29] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-02-18 08:04:29] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-02-18 08:04:31] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-02-18 08:04:31] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-02-18 08:04:33] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-18 08:04:33] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-18 08:05:12] [preloader::preloader_completed] Preloading complete
+[2026-02-18 08:05:56] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-18 08:05:56] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 198 and related contents - Fired action: clean_post_cache
+[2026-02-18 08:05:56] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 198 and related contents - Fired action: clean_post_cache
+[2026-02-18 08:05:56] [cache_controller::start_cache_preloader_for_specific_urls] Adding 4 URLs to preloader queue
+[2026-02-18 08:05:56] [cache_controller::purge_urls] Purged cache for http://alter.local/doctor/kuzneczova-alesya-yurevna/, http://alter.local/author/admin/, http://alter.local/author/admin/feed/ + 1 other
+[2026-02-18 08:05:56] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-18 08:07:16] [preloader::preloader_jobs] Preloading URL http://alter.local/doctor/kuzneczova-alesya-yurevna/
+[2026-02-18 08:07:18] [preloader::preloader_jobs] URL http://alter.local/doctor/kuzneczova-alesya-yurevna/ preloaded successfully.
+[2026-02-18 08:07:20] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-02-18 08:07:20] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-02-18 08:07:22] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-02-18 08:07:22] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-02-18 08:07:24] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-18 08:07:24] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-18 08:07:26] [preloader::preloader_completed] Preloading complete
+[2026-02-18 09:18:51] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-18 09:18:51] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:18:51] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:18:51] [cache_controller::start_cache_preloader_for_specific_urls] Adding 5 URLs to preloader queue
+[2026-02-18 09:18:51] [cache_controller::purge_urls] Purged cache for http://alter.local/service/urologiya-nefrologiya/, http://alter.local/service_category/diagnostic/, http://alter.local/author/admin/ + 2 others
+[2026-02-18 09:18:51] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-18 09:18:53] [preloader::preloader_jobs] Preloading URL http://alter.local/service/urologiya-nefrologiya/
+[2026-02-18 09:18:53] [preloader::preloader_jobs] URL http://alter.local/service/urologiya-nefrologiya/ preloaded successfully.
+[2026-02-18 09:18:55] [preloader::preloader_jobs] Preloading URL http://alter.local/service_category/diagnostic/
+[2026-02-18 09:18:55] [preloader::preloader_jobs] URL http://alter.local/service_category/diagnostic/ preloaded successfully.
+[2026-02-18 09:18:57] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-02-18 09:18:58] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-02-18 09:19:00] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-02-18 09:19:00] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-02-18 09:19:02] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-18 09:19:02] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-18 09:20:13] [preloader::preloader_completed] Preloading complete
+[2026-02-18 09:20:20] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-18 09:20:20] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:20:20] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:20:20] [cache_controller::start_cache_preloader_for_specific_urls] Adding 5 URLs to preloader queue
+[2026-02-18 09:20:20] [cache_controller::purge_urls] Purged cache for http://alter.local/service/urologiya-nefrologiya/, http://alter.local/service_category/diagnostic/, http://alter.local/author/admin/ + 2 others
+[2026-02-18 09:20:20] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-18 09:20:27] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-02-18 09:20:27] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:20:27] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 37 and related contents - Fired action: clean_post_cache
+[2026-02-18 09:20:28] [cache_controller::start_cache_preloader_for_specific_urls] Unable to start the preloader. Another preloading process is currently running.
+[2026-02-18 09:20:28] [cache_controller::purge_urls] Purged cache for http://alter.local/service/urologiya-nefrologiya/, http://alter.local/service_category/diagnostic/, http://alter.local/author/admin/ + 2 others
+[2026-02-18 09:20:28] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-02-18 09:20:46] [preloader::preloader_jobs] Preloading URL http://alter.local/service/urologiya-nefrologiya/
+[2026-02-18 09:20:46] [preloader::preloader_jobs] URL http://alter.local/service/urologiya-nefrologiya/ preloaded successfully.
+[2026-02-18 09:20:48] [preloader::preloader_jobs] Preloading URL http://alter.local/service_category/diagnostic/
+[2026-02-18 09:20:48] [preloader::preloader_jobs] URL http://alter.local/service_category/diagnostic/ preloaded successfully.
+[2026-02-18 09:20:50] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-02-18 09:20:50] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-02-18 09:20:52] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-02-18 09:20:52] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-02-18 09:20:54] [preloader::preloader_jobs] Preloading URL http://alter.local/
+[2026-02-18 09:20:54] [preloader::preloader_jobs] URL http://alter.local/ preloaded successfully.
+[2026-02-18 09:21:33] [preloader::preloader_completed] Preloading complete
+[2026-03-02 10:24:40] [cache_controller::purge_cache_queue_write] queue file not exist
+[2026-03-02 10:24:40] [cache_controller::purge_cache_on_post_edit] Purge Cloudflare cache for only post id 21 and related contents - Fired action: deleted_post
+[2026-03-02 10:25:01] [cache_controller::start_cache_preloader_for_specific_urls] Adding 5 URLs to preloader queue
+[2026-03-02 10:25:02] [cache_controller::purge_urls] Purged cache for http://alter.local/?p=21, http://alter.local/author/admin/, http://alter.local/author/admin/feed/ + 4 others
+[2026-03-02 10:25:02] [cache_controller::purge_cache_queue_job] Cache purging complete
+[2026-03-02 10:25:02] [preloader::preloader_jobs] Preloading URL http://alter.local/?p=21
+[2026-03-02 10:25:02] [preloader::preloader_jobs] Error preloading URL http://alter.local/?p=21. Status: 404
+[2026-03-02 10:25:04] [preloader::preloader_jobs] Preloading URL http://alter.local/?p=21
+[2026-03-02 10:25:04] [preloader::preloader_jobs] Error preloading URL http://alter.local/?p=21. Status: 404
+[2026-03-02 10:25:06] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-03-02 10:25:06] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-03-02 10:25:08] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/
+[2026-03-02 10:25:08] [preloader::preloader_jobs] URL http://alter.local/author/admin/ preloaded successfully.
+[2026-03-02 10:25:10] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-03-02 10:25:10] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-03-02 10:25:12] [preloader::preloader_jobs] Preloading URL http://alter.local/author/admin/feed/
+[2026-03-02 10:25:12] [preloader::preloader_jobs] URL http://alter.local/author/admin/feed/ preloaded successfully.
+[2026-03-02 10:25:14] [preloader::preloader_jobs] Preloading URL http://alter.local/?p=21feed/
+[2026-03-02 10:25:14] [preloader::preloader_jobs] Error preloading URL http://alter.local/?p=21feed/. Status: 404
+[2026-03-02 10:25:16] [preloader::preloader_jobs] Preloading URL http://alter.local/?p=21feed/
+[2026-03-02 10:25:16] [preloader::preloader_jobs] Error preloading URL http://alter.local/?p=21feed/. Status: 404
+[2026-03-02 10:29:06] [preloader::preloader_completed] Preloading complete
